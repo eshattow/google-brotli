@@ -88,6 +88,13 @@ jobs:
             c_flags: -march=armv7-a -mfloat-abi=hard -mfpu=neon
             extra_apt_pkgs: gcc-arm-linux-gnueabihf libc6-dev-armhf-cross qemu-user
 
+          - name: cmake:qemu-riscv64-gnu-gcc
+            build_system: cmake
+            c_compiler: riscv64-linux-gnu-gcc
+            cxx_compiler: riscv64-linux-gnu-g++
+            c_flags: -march=riscv64
+            extra_apt_pkgs: gcc-riscv64-linux-gnu libc6-dev-riscv64-cross qemu-user
+
           - name: cmake-osx:clang
             build_system: cmake
             c_compiler: clang
